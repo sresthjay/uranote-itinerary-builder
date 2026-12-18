@@ -1679,12 +1679,12 @@ export default function ItineraryForm({
                                                     category
                                                 </option>
 
-                                                <option value="Budget">
-                                                    Budget
-                                                </option>
-
                                                 <option value="Deluxe">
                                                     Deluxe
+                                                </option>
+
+                                                <option value="Super Deluxe">
+                                                    Super Deluxe
                                                 </option>
 
                                                 <option value="3 Star">

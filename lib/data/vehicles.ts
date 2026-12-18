@@ -105,6 +105,13 @@ export const vehicles: Vehicle[] = [
     },
 
     {
+        id: "4x4-gymny",
+        name: "4x4 Gymny",
+        carrier: true,
+        seatingCapacity: 4,
+    },
+
+    {
         id: "tempo-traveller-10",
         name: "Maharaja Traveller 1x1",
         carrier: true,

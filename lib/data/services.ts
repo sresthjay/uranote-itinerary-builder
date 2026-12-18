@@ -174,6 +174,10 @@ export const services: Service[] = [
                 name: "Deluxe Package",
             },
             {
+                id: "super-deluxe",
+                name: "Super Deluxe Package",
+            },
+            {
                 id: "three-star",
                 name: "3 Star Package",
             },
